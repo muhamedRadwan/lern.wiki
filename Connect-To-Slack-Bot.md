@@ -3,8 +3,7 @@ Go to your [your Apps on slack](https://api.slack.com/apps) select or create new
 select OAuth & Permissions from left-sidebar 
 
 go to Scopes and then add these permissions to Bot Token Scopes:
-channels:read
-View basic information about public channels in a workspace
+1. channels:read >View basic information about public channels in a workspace
 
 1. chat:write > Send messages as @Appname 
 
